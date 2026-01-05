@@ -1,0 +1,13 @@
+torch
+torchvision
+numpy
+pillow
+faiss-cpu
+streamlit
+scikit-learn
+google-search-results
+python-dotenv
+faiss-cpu
+streamlit
+tqdm
+Pillow

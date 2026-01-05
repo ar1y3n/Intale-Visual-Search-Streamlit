@@ -1,0 +1,29 @@
+# Environment Variables (Sensitive)
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit
+.streamlit/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Large binaries/Data (Optional - uncomment if you want to exclude these)
+# data/
+# index/
+# model.pth
